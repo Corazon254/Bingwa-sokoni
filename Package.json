@@ -1,0 +1,14 @@
+
+{
+  "name": "bingwa-sokoni",
+  "version": "1.0.0",
+  "description": "Bingwa Sokoni M-PESA STK Push",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
+ 
